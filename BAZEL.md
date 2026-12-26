@@ -239,9 +239,9 @@ printed instructions.
 To run pachctl, `bazel run //:pachctl`.
 
 If you want to install `pachctl` from this source tree, run
-`bazel run --stamp //src/server/cmd/pachctl:install` or `bazel run //src/serer/cmd/pachctl:install`.
+`bazel run --stamp //src/server/cmd/pachctl:install` or `bazel run //src/server/cmd/pachctl:install`.
 `--stamp` causes a version number to be baked into the installed binary, which enables server/client
-compatability checks. Without `--stamp`, the installed binary behaves like
+compatibility checks. Without `--stamp`, the installed binary behaves like
 `go install ./src/server/cmd/pachctl`. From a release tag, you probably want the stamped version.
 
 It can be confusing to install an unstamped pachctl binary, because you won't know how new the
